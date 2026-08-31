@@ -1,17 +1,17 @@
-# mini_katalog_uygulamasi
+# Mini Katalog Uygulaması
 
-A new Flutter project.
+Bu proje, kullanıcıların çeşitli ürünleri veya içerikleri liste halinde görüntüleyebileceği bir mobil katalog uygulamasıdır. 
 
-## Getting Started
+## Kullanılan Teknolojiler
+* Flutter
+* Dart
 
-This project is a starting point for a Flutter application.
+## Kurulum
+Projeyi kendi cihazınızda çalıştırmak için aşağıdaki adımları izleyebilirsiniz:
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Repoyu bilgisayarınıza klonlayın:
+`git clone https://github.com/selmanc10/mini-katalog-uygulamasi.git`
+2. Gerekli paketleri indirin:
+`flutter pub get`
+3. Uygulamayı çalıştırın:
+`flutter run`
